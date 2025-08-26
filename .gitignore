@@ -1,0 +1,16 @@
+# Java / build
+/out/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs/Editors
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
